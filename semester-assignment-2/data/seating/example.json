@@ -1,0 +1,7 @@
+{
+  "tables": 10,
+  "seats_per_table": 10,
+  "genders": "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF",
+  "incompatible": [[1, 5], [2, 12], [20, 70], [33, 91]],
+  "together": [[3, 53], [25, 75]]
+}
